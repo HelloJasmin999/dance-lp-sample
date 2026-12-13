@@ -1,0 +1,6 @@
+// Cloudflare に「このフォルダの中身を、そのままWebページとして公開する」と伝える設定ファイルです
+{
+  "name": "dance-lp-sample",
+  "compatibility_date": "2025-12-01",
+  "assets": { "directory": "." }
+}
