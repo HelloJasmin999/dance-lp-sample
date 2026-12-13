@@ -264,6 +264,10 @@ body::after {
 .contact-inner { position: relative; }
 .contact-inner > p { color: var(--dim); margin-bottom: 3rem; }
 
+/* 明るい背景（講座）の上に置く注意書き */
+.sample-note-light { color: var(--wine); border-color: rgba(110, 43, 34, .45); margin: 1.2rem 0 0; line-height: 1.7; }
+.footer-note { font-family: var(--sans); font-size: .72rem; letter-spacing: .05em; line-height: 1.7; margin-bottom: .6rem; color: rgba(247, 239, 233, .55); }
+
 .site-footer { padding: 1.8rem; text-align: center; font-family: var(--latin); font-size: .8rem; letter-spacing: .15em; color: rgba(247, 239, 233, .4); background: var(--night); border-top: 1px solid rgba(247, 239, 233, .08); }
 
 /* =========================================================
