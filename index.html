@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>原田ジャスミン ｜ ダンス講師</title>
+  <meta name="description" content="バレエ27年・社交ダンス13年。体に優しい歩き方の講座も開いているダンス講師、原田ジャスミンの紹介ページです。">
+  <!-- 文字の形（フォント）：Google Fonts の無料フォント（SIL Open Font License）を使っています -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ===== 読み込みの演出：数字が 0→100 まで進み、幕が上下に割れる ===== -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-panel loader-top"></div>
+    <div class="loader-panel loader-bottom"></div>
+    <p class="loader-count"><span id="loader-num">0</span></p>
+    <p class="loader-name">Jasmine Harada</p>
+  </div>
+
+  <!-- マウスについてくる丸（PCだけ） -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- どこまで読んだかの線 -->
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Jasmine Harada</a>
+    <nav class="nav">
+      <a href="#about">自己紹介</a>
+      <a href="#lessons">講座</a>
+      <a href="#voices">受講者の声</a>
+      <a href="#contact" class="nav-cta">お問い合わせ</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== トップ ===== -->
+    <section class="hero" id="top">
+
+      <!-- ▼ 背景の動く「絹のリボン」は、プログラムで描いています（素材のダウンロード不要）。
+           踊っている動画に差し替えるとき：下の <canvas> の行を消して、同じ場所に
+             <video class="hero-video" src="images/hero.mp4" autoplay muted loop playsinline></video>
+           を入れてください（dance-lp-impact の中に images フォルダを作り、動画を入れます）。
+           写真にしたいときは
+             <img class="hero-video" src="images/hero.jpg" alt="踊る原田ジャスミン">
+           です。 -->
+      <canvas class="hero-canvas" id="ribbons" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-inner" id="hero-inner">
+        <p class="hero-label"><span class="dot"></span>Ballet 27 yrs ／ Ballroom 13 yrs</p>
+
+        <h1 class="hero-title">
+          <span class="hero-big" aria-hidden="true">
+            <span class="mask"><span class="rise">Grace</span></span>
+            <span class="mask"><span class="rise italic">in Motion</span></span>
+          </span>
+          <span class="hero-jp mask"><span class="rise">ひと足ごとに、美しく、やさしく。</span></span>
+        </h1>
+
+        <div class="hero-foot">
+          <p class="hero-name mask"><span class="rise">ダンス講師　原田ジャスミン</span></p>
+          <a class="btn magnetic" href="#lessons"><span class="btn-text">講座を見る</span><span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#statement" aria-label="下へ"><span></span></a>
+    </section>
+
+    <!-- 流れる巨大な文字の帯（スクロールの速さで勢いが変わります） -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee">
+        <span>Ballet</span><i>✦</i><span class="outline">Ballroom</span><i>✦</i><span>Walking</span><i>✦</i>
+        <span>Ballet</span><i>✦</i><span class="outline">Ballroom</span><i>✦</i><span>Walking</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== ひとこと（スクロールに合わせて文字が順に明るくなる） ===== -->
+    <section class="statement" id="statement">
+      <p class="statement-text" id="statement-text">美しい動きは、体にもやさしい。27年のバレエと13年の社交ダンスで見つけた答えを、あなたの毎日の一歩へ。</p>
+    </section>
+
+    <!-- ===== 自己紹介 ===== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+
+        <!-- 写真の仮の枠（スクロールすると、枠が広がりながら現れます）。
+             写真を入れるときは、中の <span class="photo-label">…</span> を消して
+               <img src="images/profile.jpg" alt="原田ジャスミンの写真">
+             を入れてください。 -->
+        <div class="photo photo-portrait expand" aria-label="プロフィール写真（準備中）">
+          <span class="photo-label">Portrait</span>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow reveal">01 ／ About</p>
+          <h2 class="title split">踊ることは、<br>体と話すこと。</h2>
+          <p class="reveal">
+            はじめまして、原田ジャスミンです。幼いころにバレエと出会い、そこから27年。
+            その後、社交ダンスの世界にも魅せられ、13年続けてきました。
+          </p>
+          <p class="reveal">
+            無理に形をつくるのではなく、体の声を聞きながら、
+            その人らしい美しさを一緒に見つけていきます。
+          </p>
+          <div class="numbers">
+            <div class="reveal"><span class="num" data-count="27">0</span><span class="num-unit">years</span><span class="num-label">バレエ</span></div>
+            <div class="reveal"><span class="num" data-count="13">0</span><span class="num-unit">years</span><span class="num-label">社交ダンス</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 講座の内容（スクロールすると横に流れる） ===== -->
+    <section class="lessons" id="lessons">
+      <div class="lessons-sticky">
+        <div class="lessons-head">
+          <p class="eyebrow">02 ／ Lessons</p>
+          <h2 class="title">講座の内容</h2>
+          <p class="lessons-lead">年齢や経験は問いません。<br>はじめての方も、ブランクのある方も歓迎します。</p>
+        </div>
+
+        <div class="lessons-track" id="lessons-track">
+          <article class="lesson">
+            <!-- 写真の仮の枠（中の span を <img src="images/ballet.jpg" alt="バレエ講座の様子"> に置き換え） -->
+            <div class="photo lesson-photo photo-a"><span class="photo-label">Ballet</span></div>
+            <div class="lesson-body">
+              <span class="lesson-no">01</span>
+              <h3>大人のバレエ</h3>
+              <p>バーレッスンを中心に、姿勢と呼吸を整えます。体の軸を感じながら、しなやかな動きを身につけます。</p>
+            </div>
+          </article>
+          <article class="lesson">
+            <!-- 写真の仮の枠（中の span を <img src="images/ballroom.jpg" alt="社交ダンス講座の様子"> に置き換え） -->
+            <div class="photo lesson-photo photo-b"><span class="photo-label">Ballroom</span></div>
+            <div class="lesson-body">
+              <span class="lesson-no">02</span>
+              <h3>社交ダンス</h3>
+              <p>ワルツやルンバなど、基本のステップから。相手と呼吸を合わせて踊る楽しさを味わいます。</p>
+            </div>
+          </article>
+          <article class="lesson">
+            <!-- 写真の仮の枠（中の span を <img src="images/walking.jpg" alt="歩き方講座の様子"> に置き換え） -->
+            <div class="photo lesson-photo photo-c"><span class="photo-label">Walking</span></div>
+            <div class="lesson-body">
+              <span class="lesson-no">03</span>
+              <h3>体に優しい歩き方</h3>
+              <p>ダンスの体の使い方を、毎日の「歩く」に。膝や腰に負担をかけにくい、楽で美しい歩き方を練習します。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 受講者の声（仮の文章） ===== -->
+    <section class="section voices" id="voices">
+      <div class="container">
+        <p class="eyebrow reveal">03 ／ Voices</p>
+        <h2 class="title split">受講者の声</h2>
+        <p class="sample-note reveal">※ 下の文章は、ページの見た目を確かめるための<strong>仮の文章（サンプル）</strong>です。実際の受講者の声ではありません。</p>
+
+        <div class="voice-list">
+          <figure class="voice reveal">
+            <blockquote>【サンプル】ここに受講者の方の感想が入ります。レッスンを受けて感じた変化などを、2〜3行で紹介します。</blockquote>
+            <figcaption>【仮】40代・バレエ講座</figcaption>
+          </figure>
+          <figure class="voice reveal">
+            <blockquote>【サンプル】ここに受講者の方の感想が入ります。教室の雰囲気や、通ってよかったことなどを紹介します。</blockquote>
+            <figcaption>【仮】60代・社交ダンス講座</figcaption>
+          </figure>
+          <figure class="voice reveal">
+            <blockquote>【サンプル】ここに受講者の方の感想が入ります。歩き方の講座を受けたあとの、毎日の暮らしの変化などを紹介します。</blockquote>
+            <figcaption>【仮】50代・歩き方講座</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== お問い合わせ ===== -->
+    <section class="contact" id="contact">
+      <p class="contact-giant" id="contact-giant" aria-hidden="true">Let's Dance</p>
+      <div class="contact-inner">
+        <p class="eyebrow reveal">04 ／ Contact</p>
+        <h2 class="title split">まずは、体験から。</h2>
+        <p class="reveal">体験レッスンや講座について、お気軽にお問い合わせください。</p>
+        <!-- 行き先はまだ決まっていません。決まったら href="#" を
+             お問い合わせフォームのURLなどに書き換えてください。
+             （メールアドレスや電話番号をそのまま書くのは避けましょう） -->
+        <a class="btn btn-solid magnetic reveal" href="#" id="contact-btn"><span class="btn-text">お問い合わせはこちら</span><span class="btn-arrow">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Jasmine Harada</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
